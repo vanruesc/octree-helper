@@ -1,9 +1,5 @@
 # Octree Helper
 
-[![Build status](https://travis-ci.org/vanruesc/octree-helper.svg?branch=master)](https://travis-ci.org/vanruesc/octree-helper) 
-[![npm version](https://badgen.net/npm/v/octree-helper?color=green)](https://www.npmjs.com/package/octree-helper)
-[![Peer dependencies](https://david-dm.org/vanruesc/octree-helper/peer-status.svg)](https://david-dm.org/vanruesc/octree-helper?type=peer)
-
 > [!NOTE]
 > **octree-helper has moved** to the [sparse-octree monorepo](https://github.com/vanruesc/sparse-octree/tree/main/packages/octree-helper). All new development, releases, and issues are handled there. The npm package is [`octree-helper`](https://www.npmjs.com/package/octree-helper).
 
